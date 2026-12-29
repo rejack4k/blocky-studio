@@ -1,0 +1,25 @@
+name: Set up renderer
+description: Blender (bpy), FFmpeg, fonts and the voice model
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with: { python-version: "3.13" }
+    - shell: bash
+      run: |
+        sudo apt-get update -q
+        sudo apt-get install -y -q ffmpeg fonts-dejavu-core libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 libegl1
+        pip install -r requirements.txt
+    - uses: actions/cache@v4
+      id: voice
+      with:
+        path: |
+          assets/kokoro-v1.0.int8.onnx
+          assets/voices-v1.0.bin
+        key: kokoro-v1.0
+    - shell: bash
+      run: |
+        cd assets
+        base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+        for f in kokoro-v1.0.int8.onnx voices-v1.0.bin; do [ -f $f ] || curl -fsSL --retry 5 -o $f $base/$f; done
+        sha256sum -c voice.sha256

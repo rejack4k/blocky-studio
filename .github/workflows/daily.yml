@@ -1,0 +1,110 @@
+name: Daily studio
+on:
+  schedule:
+    - cron: "17 3 * * *"    # UTC. Main run, hours before the first slot
+    - cron: "47 6 * * *"    # backup; does nothing if today's videos already exist
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: write
+concurrency:
+  group: studio-state       # only one run may touch the ledger at a time
+  cancel-in-progress: false
+env:
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+jobs:
+  plan:
+    runs-on: ${{ vars.RUNNER || 'ubuntu-24.04' }}
+    outputs:
+      ids: ${{ steps.plan.outputs.ids }}
+      date: ${{ steps.plan.outputs.date }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install requests PyYAML tzdata
+      - id: plan
+        run: python -m studio plan
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        if: steps.plan.outputs.ids != '[]'
+        with: { name: stories, path: work/stories }
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ${{ vars.RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup-render
+      - uses: actions/download-artifact@v4
+        with: { name: stories, path: work/stories }
+      - run: python -m studio render "${{ matrix.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.id }}
+          path: |
+            work/out/${{ matrix.id }}/video.mp4
+            work/out/${{ matrix.id }}/thumb.jpg
+            work/out/${{ matrix.id }}/report.json
+            work/out/${{ matrix.id }}/story.json
+          retention-days: 7
+
+  publish:
+    needs: [plan, render]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ${{ vars.RUNNER || 'ubuntu-24.04' }}
+    environment:
+      name: github-pages
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PLAN_DATE: ${{ needs.plan.outputs.date }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: |
+          pip install requests PyYAML tzdata
+          git config user.name "studio-bot"
+          git config user.email "studio-bot@users.noreply.github.com"
+      - uses: actions/download-artifact@v4
+        with: { pattern: video-*, path: work/dl }
+      - run: |
+          mkdir -p work/out
+          for d in work/dl/video-*; do [ -d "$d" ] && cp -r "$d" "work/out/${d##*video-}"; done; true
+      - run: python -m studio register
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - uses: actions/deploy-pages@v4
+      - run: python -m studio publish
+      - run: gh workflow enable daily.yml && gh workflow enable verify.yml   # prevents the 60-day auto-disable
+
+  alarm:
+    needs: [plan, render, publish]
+    if: ${{ failure() }}
+    runs-on: ${{ vars.RUNNER || 'ubuntu-24.04' }}
+    steps:
+      - env:
+          URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] && curl -sS -o /dev/null "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=Studio run FAILED: $URL"
+          [ -n "$DISCORD_WEBHOOK_URL" ] && curl -sS -o /dev/null -H "Content-Type: application/json" -d "{\"content\":\"Studio run FAILED: $URL\"}" "$DISCORD_WEBHOOK_URL"; true

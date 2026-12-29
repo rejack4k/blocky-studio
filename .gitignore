@@ -1,0 +1,7 @@
+work/
+.venv/
+__pycache__/
+*.onnx
+assets/voices-*.bin
+.env
+*secret*.json

@@ -1,0 +1,318 @@
+{
+ "title": "Someone Is Knocking From Inside",
+ "logline": "Two siblings hear knocking inside the attic of their new house and find a surprise nobody expected.",
+ "category": "kid-friendly horror mystery",
+ "mood": "horror",
+ "characters": [
+  {
+   "id": "c1",
+   "name": "Leo",
+   "voice": "am_puck",
+   "pitch": 1.08,
+   "skin": "#f2c29b",
+   "hair": "short",
+   "hair_color": "#3a2618",
+   "shirt": "#d9822b",
+   "pants": "#33415c",
+   "accessory": "none"
+  },
+  {
+   "id": "c2",
+   "name": "Ruby",
+   "voice": "af_nova",
+   "pitch": 1.12,
+   "skin": "#f6d0b1",
+   "hair": "long",
+   "hair_color": "#8a2f23",
+   "shirt": "#5b4bb5",
+   "pants": "#2b2b36",
+   "accessory": "bow"
+  },
+  {
+   "id": "c3",
+   "name": "Grandpa Joe",
+   "voice": "bm_george",
+   "pitch": 0.93,
+   "skin": "#e0ac86",
+   "hair": "short",
+   "hair_color": "#d8d8de",
+   "shirt": "#4f7a4a",
+   "pants": "#3d3a36",
+   "accessory": "glasses"
+  }
+ ],
+ "scenes": [
+  {
+   "setting": "haunted_house",
+   "night": true,
+   "cast": [
+    "c1",
+    "c2"
+   ],
+   "lines": [
+    {
+     "speaker": "c2",
+     "text": "Leo! Something is knocking inside the wall!",
+     "emotion": "scared",
+     "action": "point",
+     "shot": "closeup",
+     "sfx": "knock"
+    },
+    {
+     "speaker": "c1",
+     "text": "Relax, Ruby. It's an old house. Old houses make noises.",
+     "emotion": "smug",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c2",
+     "text": "Old houses don't knock three times and then wait.",
+     "emotion": "scared",
+     "action": "shake",
+     "shot": "closeup",
+     "sfx": "knock"
+    },
+    {
+     "speaker": "c1",
+     "text": "Okay. That one was weird. I'm not scared, though.",
+     "emotion": "scared",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Leo was extremely scared.",
+     "emotion": "neutral",
+     "action": "idle",
+     "shot": "wide",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c2",
+     "text": "Then why are you hiding behind my pillow?",
+     "emotion": "smug",
+     "action": "point",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c1",
+     "text": "I'm not hiding. I'm guarding it very closely.",
+     "emotion": "neutral",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c2",
+     "text": "Look! There's a note under the door. It has my name!",
+     "emotion": "surprised",
+     "action": "point",
+     "shot": "closeup",
+     "sfx": "sting"
+    },
+    {
+     "speaker": "c1",
+     "text": "It says, do not open the attic before midnight.",
+     "emotion": "scared",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "heartbeat"
+    },
+    {
+     "speaker": "c2",
+     "text": "What happens at midnight?",
+     "emotion": "scared",
+     "action": "idle",
+     "shot": "closeup",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c1",
+     "text": "I don't know, but it's eleven fifty nine.",
+     "emotion": "surprised",
+     "action": "shake",
+     "shot": "closeup",
+     "sfx": "heartbeat"
+    }
+   ]
+  },
+  {
+   "setting": "home",
+   "night": true,
+   "cast": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "lines": [
+    {
+     "speaker": "c3",
+     "text": "Why are you two holding a frying pan and a pillow?",
+     "emotion": "surprised",
+     "action": "enter",
+     "shot": "wide",
+     "sfx": "pop"
+    },
+    {
+     "speaker": "c2",
+     "text": "Grandpa, there's a monster in the attic. It left me a note!",
+     "emotion": "scared",
+     "action": "point",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c3",
+     "text": "A monster with neat handwriting? Show me that.",
+     "emotion": "neutral",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c2",
+     "text": "See? It knows my name. It even drew a little star.",
+     "emotion": "scared",
+     "action": "shake",
+     "shot": "closeup",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c3",
+     "text": "Hmm. Very dangerous. Monsters only draw stars for their favorite snacks.",
+     "emotion": "smug",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c1",
+     "text": "Don't go up there! We haven't made a plan!",
+     "emotion": "scared",
+     "action": "shake",
+     "shot": "closeup",
+     "sfx": "whoosh"
+    },
+    {
+     "speaker": "c3",
+     "text": "I have a plan. I open the door.",
+     "emotion": "smug",
+     "action": "step_forward",
+     "shot": "medium",
+     "sfx": "sting"
+    }
+   ]
+  },
+  {
+   "setting": "haunted_house",
+   "night": false,
+   "cast": [
+    "c3",
+    "c1",
+    "c2"
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "The clock struck midnight, and the attic lit up.",
+     "emotion": "neutral",
+     "action": "idle",
+     "shot": "wide",
+     "sfx": "boom"
+    },
+    {
+     "speaker": "c3",
+     "text": "Surprise! Happy birthday, Ruby!",
+     "emotion": "happy",
+     "action": "cheer",
+     "shot": "closeup",
+     "sfx": "ding"
+    },
+    {
+     "speaker": "c2",
+     "text": "My birthday? Then who was knocking?",
+     "emotion": "surprised",
+     "action": "talk",
+     "shot": "closeup",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c3",
+     "text": "Me. I was hammering up your new treehouse window.",
+     "emotion": "happy",
+     "action": "laugh",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c2",
+     "text": "You built me a treehouse? That's the best present ever!",
+     "emotion": "happy",
+     "action": "jump",
+     "shot": "medium",
+     "sfx": "ding"
+    },
+    {
+     "speaker": "c1",
+     "text": "And the spooky note was to keep us out?",
+     "emotion": "neutral",
+     "action": "point",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c3",
+     "text": "Exactly. It was a very good note.",
+     "emotion": "smug",
+     "action": "talk",
+     "shot": "medium",
+     "sfx": "none"
+    },
+    {
+     "speaker": "c2",
+     "text": "Wait. Grandpa, you were downstairs with us just now.",
+     "emotion": "scared",
+     "action": "shake",
+     "shot": "closeup",
+     "sfx": "scratch"
+    },
+    {
+     "speaker": "c3",
+     "text": "So who is still knocking up there?",
+     "emotion": "scared",
+     "action": "idle",
+     "shot": "closeup",
+     "sfx": "knock"
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "WHO'S KNOCKING?",
+  "character": "c2",
+  "emotion": "scared"
+ },
+ "captions": {
+  "youtube_title": "Someone Was Knocking From Inside Our Wall \ud83d\ude28",
+  "youtube_description": "Leo and Ruby hear knocking in their new house and find a note with Ruby's name. An original blocky cartoon mystery with a twist at the end.",
+  "tags": [
+   "blocky animation",
+   "cartoon story",
+   "spooky story",
+   "plot twist"
+  ],
+  "tiktok": "Wait for the last line \ud83d\ude28",
+  "instagram": "Who is still knocking? \ud83d\udc40",
+  "facebook": "A spooky family mystery with a twist. Who do you think is knocking?",
+  "hashtags": [
+   "#cartoon",
+   "#animation",
+   "#story",
+   "#plottwist"
+  ]
+ }
+}

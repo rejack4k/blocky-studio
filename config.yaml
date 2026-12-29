@@ -1,0 +1,45 @@
+# ---- Edit this file, commit, done. Secrets NEVER go here. ----
+channel_name: "Blocky Tales"
+
+# "test" = YouTube uploads as PRIVATE, TikTok/IG/FB saved as Buffer DRAFTS.
+# "live" = public, scheduled. Switch only after watching a few test videos.
+mode: test
+
+# REQUIRED legal declaration (YouTube / COPPA). Roblox-style stories are often
+# aimed at children. Set true or false honestly; the system won't publish while null.
+made_for_kids: null
+
+audience_timezone: "America/New_York"
+slots: ["12:00", "18:00"]     # starting points; adjust from your analytics
+
+platforms: [youtube, tiktok]   # add instagram, facebook later if you want
+label_ai_generated: true
+
+# Picks THEMES from popular videos (titles only; nothing is downloaded or copied).
+trends:
+  enabled: true
+  query: "roblox story"
+  days: 60
+  min_views: 1000000
+
+story:
+  models: ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+  categories:
+    - family drama
+    - rich versus poor
+    - school story
+    - kid-friendly horror mystery
+    - betrayal and friendship
+    - military rescue
+    - superhero
+    - funny situation
+    - plot twist
+
+video:
+  fps: 12                 # cartoon "on twos"; raise to 24 for smoother, 2x slower
+  render_width: 720       # upscaled to 1080x1920 in the edit
+  render_height: 1280
+  samples: 4
+  outlines: true          # bold cartoon ink lines; false = soft 3D look
+  min_seconds: 60
+  max_seconds: 89         # Facebook Reels via API stop at 90 s

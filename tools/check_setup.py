@@ -16,7 +16,14 @@ def kids():
     assert cfg["made_for_kids"] is not None, "set made_for_kids in config.yaml"
 
 def gemini():
-    story.call_gemini(cfg["story"]["models"][0], 'Return JSON {"ok": true}')
+    errors = []
+    for model in cfg["story"]["models"]:     # same fallback order as the daily run
+        try:
+            story.call_gemini(model, 'Return JSON {"ok": true}')
+            return model
+        except story.StoryError as e:
+            errors.append(str(e)[:200])
+    raise story.StoryError(" | ".join(errors))
 
 def channels():
     found = buffer.channels()

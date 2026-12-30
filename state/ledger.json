@@ -296,9 +296,12 @@
    },
    "platforms": {
     "youtube": {
-     "status": "submitting",
+     "status": "scheduled",
      "attempts": 1,
-     "via": "buffer"
+     "via": "buffer",
+     "id": "6b34a630f825697b22a074b5",
+     "due": "2026-12-30T17:00:00Z",
+     "error": ""
     },
     "tiktok": {
      "status": "pending",

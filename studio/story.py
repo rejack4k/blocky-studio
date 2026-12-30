@@ -23,7 +23,7 @@ Do NOT resemble any of these previous stories:
 {history}
 
 Rules:
-- 215 to 245 spoken words in total (this becomes 65-85 seconds).
+- 230 to 255 spoken words in total (this becomes 65-80 seconds). Excited, energetic dialogue.
 - The FIRST line is a shocking, curiosity-raising line under 10 words, shot "closeup".
 - 2 to 4 characters, 2 to 4 scenes, 18 to 30 lines. Lines are under 20 words.
 - Conflict rises, then a surprise twist that was fairly set up, then a satisfying last line.
@@ -89,7 +89,7 @@ def validate(s):
                 assert 0 < len(ln["text"].split()) <= 30, "line length"
                 lines.append(ln["text"])
         n = sum(len(t.split()) for t in lines)
-        assert 205 <= n <= 260, f"word count {n} outside 205-260"
+        assert 215 <= n <= 270, f"word count {n} outside 215-270"
         cap = s["captions"]
         for k in ("youtube_title", "youtube_description", "tiktok", "instagram", "facebook"):
             assert cap[k].strip(), f"missing caption {k}"

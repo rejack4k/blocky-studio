@@ -304,9 +304,12 @@
      "error": ""
     },
     "tiktok": {
-     "status": "submitting",
+     "status": "scheduled",
      "attempts": 1,
-     "via": "buffer"
+     "via": "buffer",
+     "id": "6b34a63383506ddadd1fb075",
+     "due": "2026-12-30T17:00:00Z",
+     "error": ""
     }
    }
   },

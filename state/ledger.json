@@ -304,6 +304,303 @@
      "attempts": 0
     }
    }
+  },
+  "2026-12-30-2": {
+   "created": "2026-12-30T04:20:48.946112+00:002",
+   "due": "2026-12-30T23:00:00Z",
+   "sha256": "c9a881ca2aa57e3fafe88f155d4f3cc66d89e5049293454497b7e334be297782",
+   "duration": 78.7,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2026-12-30-2.mp4",
+   "story": {
+    "title": "The Golden Glove Mystery",
+    "logline": "When a rich boy accuses a poor boy of stealing his fortune, a lost glove reveals the real, furry thief.",
+    "category": "rich versus poor",
+    "mood": "comedy",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Leo",
+      "voice": "am_adam",
+      "pitch": 1.05,
+      "skin": "#F3D2B8",
+      "hair": "spiky",
+      "hair_color": "#4A2E00",
+      "shirt": "#FFD700",
+      "pants": "#1A1A1A",
+      "accessory": "crown"
+     },
+     {
+      "id": "c2",
+      "name": "Sam",
+      "voice": "am_michael",
+      "pitch": 0.98,
+      "skin": "#E0AC69",
+      "hair": "short",
+      "hair_color": "#1F1F1F",
+      "shirt": "#708090",
+      "pants": "#4682B4",
+      "accessory": "none"
+     },
+     {
+      "id": "c3",
+      "name": "Nora",
+      "voice": "af_sarah",
+      "pitch": 1.1,
+      "skin": "#F3D2B8",
+      "hair": "ponytail",
+      "hair_color": "#D4AF37",
+      "shirt": "#FF69B4",
+      "pants": "#FFFFFF",
+      "accessory": "bow"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "mansion",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "My fortune vanishes every single time I sleep!",
+        "emotion": "scared",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c3",
+        "text": "Another gold coin disappeared from your desk today, Leo?",
+        "emotion": "surprised",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Yes! And look at that poor boy lurking near our gate!",
+        "emotion": "angry",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "I was only searching for my lost glove, I swear!",
+        "emotion": "sad",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "You are poor and sneaky! You stole my gold coins!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "I never steal! I dropped my brown glove near your garden yesterday.",
+        "emotion": "crying",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Stop fighting, Leo! We need actual proof before blaming Sam.",
+        "emotion": "neutral",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "setting": "street",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "The thief must have hidden my shiny gold somewhere close.",
+        "emotion": "neutral",
+        "action": "step_forward",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look near that tall hollow tree! I saw something sparkling inside.",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "If my missing coins are in there, you definitely hid them!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Let's reach inside carefully and see what is actually in there.",
+        "emotion": "scared",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Be careful! Whatever took it might still be hiding in there!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "closeup",
+        "sfx": "heartbeat"
+       }
+      ]
+     },
+     {
+      "setting": "mansion",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Aha! Here is a dirty brown glove stuffed full of coins!",
+        "emotion": "surprised",
+        "action": "jump",
+        "shot": "medium",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "That is my lost glove! See, I told you I lost it!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "This lost glove proves you used it to carry my riches!",
+        "emotion": "smug",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Wait, look down! Who is tugging on the glove right now?",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Wait a minute... is that my pet puppy, Barnaby?!",
+        "emotion": "surprised",
+        "action": "fall",
+        "shot": "closeup",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c2",
+        "text": "Your pet puppy stole my glove and stuffed your gold inside?",
+        "emotion": "surprised",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Barnaby loves shiny objects and chewing soft leather gloves!",
+        "emotion": "happy",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Oh wow... I wrongfully accused you when my pet was responsible.",
+        "emotion": "sad",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "It is alright, I am just happy to get my glove back.",
+        "emotion": "happy",
+        "action": "wave",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Take these gold coins as an apology! You are a true friend.",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "ding"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "GLOVE STOLE GOLD?",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "The Rich Boy Blamed Him Until They Found THIS in the Tree!",
+     "youtube_description": "Leo lost his fortune every night and blamed poor Sam. But a mysterious lost glove led them to the real thief!",
+     "tags": [
+      "cartoon",
+      "animation",
+      "richvspoor",
+      "stories",
+      "kids animation"
+     ],
+     "tiktok": "Who really stole the gold? \ud83d\ude31 Hidden inside a lost glove! #animation #richvspoor",
+     "instagram": "Leo thought Sam was stealing his fortune... until a lost glove proved otherwise! \ud83d\udc36\ud83d\udcb0",
+     "facebook": "A rich kid accuses a poor neighbor of stealing gold, but a lost glove reveals a shocking twist!",
+     "hashtags": [
+      "#3DAnimation",
+      "#RichVsPoor",
+      "#CartoonStory",
+      "#ShortVideo"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }

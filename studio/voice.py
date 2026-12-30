@@ -28,7 +28,17 @@ def say(text, voice, pitch=1.0):
         raise RuntimeError(f"silent voice line: {text!r}")
     return w[max(0, loud[0] - 600): loud[-1] + 1200].astype(np.float32)
 
-def build(story, workdir, fps, seed):
+# No free child voices exist in Kokoro, so adult voices are pitched up. One per character.
+KID_VOICES = [("af_heart", 1.28), ("af_nova", 1.38), ("af_bella", 1.22), ("af_sarah", 1.33)]
+KID_NARRATOR = ("bf_emma", 1.25)
+
+def voice_for(chars, speaker, kids):
+    c = chars.get(speaker)
+    if kids:
+        return KID_VOICES[list(chars).index(speaker) % len(KID_VOICES)] if c else KID_NARRATOR
+    return (c["voice"], c["pitch"]) if c else (NARRATOR_VOICE, 1.0)
+
+def build(story, workdir, fps, seed, kids=False):
     """Creates mix.wav + timeline (every picture, sound and subtitle time comes from here)."""
     chars = {c["id"]: c for c in story["characters"]}
     t, clips, cues, sounds = 0.15, [], [], []
@@ -38,7 +48,7 @@ def build(story, workdir, fps, seed):
             t += SCENE_GAP
         for li, ln in enumerate(scene["lines"]):
             c = chars.get(ln["speaker"])
-            w = say(ln["text"], c["voice"] if c else NARRATOR_VOICE, c["pitch"] if c else 1.0)
+            w = say(ln["text"], *voice_for(chars, ln["speaker"], kids))
             w = w / (np.abs(w).max() + 1e-9) * 0.8
             dur = len(w) / SR
             cues.append({"start": round(t, 3), "end": round(t + dur, 3), "scene": si, "line": li, **ln,

@@ -7,7 +7,7 @@ def produce(story, workdir, cfg):
     v = cfg["video"]
     seed = zlib.crc32(story["title"].encode())
     t0 = time.time()
-    tl = voice.build(story, workdir, v["fps"], seed)
+    tl = voice.build(story, workdir, v["fps"], seed, kids=cfg.get("voice_style") == "kids")
     if not v["min_seconds"] - 0.5 <= tl["duration"] <= v["max_seconds"] - 0.5:
         raise edit.QAError(f"voiceover is {tl['duration']:.1f}s; story must be rewritten")
     (workdir / "timeline.json").write_text(json.dumps(tl))

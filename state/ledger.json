@@ -1,1 +1,309 @@
-{"videos": {}}
+{
+ "videos": {
+  "2026-12-30-1": {
+   "created": "2026-12-30T04:20:43.232146+00:001",
+   "due": "2026-12-30T17:00:00Z",
+   "sha256": "1639502bc66544e251641944e216f618ebae8824b67f201092ec3b4e91982b2f",
+   "duration": 76.7,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2026-12-30-1.mp4",
+   "story": {
+    "title": "The Locked Lunchbox Secret",
+    "logline": "Toby thinks his mother favors his sister with a locked lunchbox full of treats, only to discover the heartwarming truth.",
+    "category": "family drama",
+    "mood": "drama",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Toby",
+      "voice": "am_puck",
+      "pitch": 1.05,
+      "skin": "#ffdbac",
+      "hair": "short",
+      "hair_color": "#4a2e00",
+      "shirt": "#3366cc",
+      "pants": "#1a1a1a",
+      "accessory": "none"
+     },
+     {
+      "id": "c2",
+      "name": "Mom",
+      "voice": "af_sarah",
+      "pitch": 1.0,
+      "skin": "#ffe0bd",
+      "hair": "bun",
+      "hair_color": "#2c1608",
+      "shirt": "#cc6699",
+      "pants": "#333333",
+      "accessory": "none"
+     },
+     {
+      "id": "c3",
+      "name": "Clara",
+      "voice": "af_bella",
+      "pitch": 1.1,
+      "skin": "#ffdbac",
+      "hair": "ponytail",
+      "hair_color": "#4a2e00",
+      "shirt": "#66cc99",
+      "pants": "#444444",
+      "accessory": "glasses"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "home",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Mom has been hiding a secret from me!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c1",
+        "text": "Every morning, Mom hand-delivers this heavy steel lunchbox to my sister Clara.",
+        "emotion": "sad",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "She locks it with a tiny key and smiles warmly.",
+        "emotion": "neutral",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Here you go, Clara! Don't let your brother see what's inside!",
+        "emotion": "happy",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Thanks Mom! You're the best! Toby would be so jealous!",
+        "emotion": "smug",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "I knew it! Clara gets rich caramel treats, while I just get dry toast!",
+        "emotion": "angry",
+        "action": "shake",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Mom clearly loves Clara way more than me.",
+        "emotion": "crying",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "setting": "school_yard",
+      "night": false,
+      "cast": [
+       "c1",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "During recess, I sneaked into the cafeteria to investigate.",
+        "emotion": "neutral",
+        "action": "step_forward",
+        "shot": "wide",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c1",
+        "text": "Clara left the mysterious steel lunchbox right on her desk.",
+        "emotion": "neutral",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "I grabbed a hairclip and picked the tiny padlock!",
+        "emotion": "smug",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "Time to expose Mom's favoritism once and for all!",
+        "emotion": "angry",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Toby! Stop! You shouldn't open that lunchbox!",
+        "emotion": "scared",
+        "action": "enter",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "Too late, Clara! I'm taking what's mine!",
+        "emotion": "smug",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "setting": "classroom",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "I popped the lid open, ready to eat delicious brownies.",
+        "emotion": "happy",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "Wait... where are the snacks? What is all this?",
+        "emotion": "surprised",
+        "action": "shake",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c3",
+        "text": "It's not food, Toby! Mom asked me to keep it safe!",
+        "emotion": "sad",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Inside the lunchbox were stacks of saved allowance coins and a handmade card.",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Mom spent three months saving her spare change in that old lunchbox!",
+        "emotion": "happy",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "She hid it with me so you wouldn't spoil your own birthday surprise!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "A birthday surprise? For me?",
+        "emotion": "surprised",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c2",
+        "text": "Happy early birthday, Toby! We bought you that new bicycle!",
+        "emotion": "happy",
+        "action": "enter",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "I thought Mom favored Clara, but she was secretly sacrificing for my dream.",
+        "emotion": "sad",
+        "action": "idle",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "I guess some secret boxes are filled with total love.",
+        "emotion": "happy",
+        "action": "wave",
+        "shot": "closeup",
+        "sfx": "none"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "SECRET LUNCHBOX REVEALED",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "He thought his mom had a favorite child... until he opened the locked lunchbox!",
+     "youtube_description": "Toby believed his sister got special treats in her locked lunchbox every day. When he finally opened it, the truth brought him to tears.",
+     "tags": [
+      "family drama",
+      "3D animation",
+      "cartoon story",
+      "wholesome",
+      "twist ending"
+     ],
+     "tiktok": "He opened his sister's locked lunchbox expecting treats... but found THIS instead! \ud83d\ude2d\u2764\ufe0f",
+     "instagram": "Toby thought his mom loved his sister more... until he unlocked the truth! \ud83d\udce6\u2728",
+     "facebook": "Toby opened his sister's locked lunchbox to prove his mom favored her. The surprise inside changed everything.",
+     "hashtags": [
+      "#animation",
+      "#familydrama",
+      "#cartoon",
+      "#storytime",
+      "#wholesome"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
+  }
+ }
+}

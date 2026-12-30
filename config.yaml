@@ -7,7 +7,7 @@ mode: test
 
 # REQUIRED legal declaration (YouTube / COPPA). Roblox-style stories are often
 # aimed at children. Set true or false honestly; the system won't publish while null.
-made_for_kids: null
+made_for_kids: false
 
 audience_timezone: "America/New_York"
 slots: ["12:00", "18:00"]     # starting points; adjust from your analytics

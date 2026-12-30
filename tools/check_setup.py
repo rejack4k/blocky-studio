@@ -27,13 +27,13 @@ def gemini():
 
 def channels():
     found = buffer.channels()
-    missing = [p for p in cfg["platforms"] if p != "youtube" and p not in found]
+    missing = [p for p in cfg["platforms"] if p not in found and not (p == "youtube" and os.environ.get("YT_REFRESH_TOKEN"))]
     assert not missing, f"connect these in Buffer: {missing}"
     return list(found)
 
 check("config made_for_kids", kids)
 check("Gemini API key", gemini)
-if "youtube" in cfg["platforms"]:
+if "youtube" in cfg["platforms"] and os.environ.get("YT_REFRESH_TOKEN"):
     check("YouTube token", lambda: youtube.token() and None)
 check("Buffer channels", channels)
 notify.send("Studio setup test message. If you can read this, notifications work.")

@@ -27,9 +27,21 @@ def channels():
             found.setdefault(c["service"], c["id"])
     return found
 
-def post_input(platform, channel_id, story, video_url, due_iso, mode, ai_label):
+def post_input(platform, channel_id, story, video_url, due_iso, mode, ai_label, made_for_kids=False):
     cap = story["captions"]
     tags = " ".join(cap.get("hashtags", [])[:5])
+    if platform == "youtube":
+        title = cap["youtube_title"].replace("<", "").replace(">", "")[:100]
+        meta = {"title": title, "categoryId": "1", "type": "short", "privacy": "public",
+                "madeForKids": bool(made_for_kids), "isAiGenerated": ai_label}
+        text = (f"{cap['youtube_description']}\n\n{tags} #Shorts\n\nOriginal fan-made animation with AI voices. "
+                "Not affiliated with Roblox Corporation.").replace("<", "").replace(">", "")[:4900]
+        data = {"channelId": channel_id, "text": text, "schedulingType": "automatic", "mode": "customScheduled",
+                "dueAt": due_iso, "needsApproval": False, "assets": [{"video": {"url": video_url}}],
+                "metadata": {"youtube": meta}}
+        if mode == "test":
+            data["saveToDraft"] = True
+        return data
     meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": ai_label},
             "facebook": {"type": "reel"},
             "tiktok": {"isAiGenerated": ai_label}}[platform]

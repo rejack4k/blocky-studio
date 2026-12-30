@@ -6,6 +6,8 @@ Two animated videos a day, made and posted by GitHub's computers. Yours can be o
 
 **Popular themes:** before writing, the studio uses YouTube's official search to find recent Roblox shorts with 1 million or more views, and picks two themes from their titles. It never downloads or copies those videos, and their titles are not given to the story writer. It needs the YouTube keys (section 4). Without them it just rotates through your categories. Change or switch off under `trends` in `config.yaml`.
 
+**YouTube through Buffer:** if the `YT_*` secrets are not set, YouTube posts go through your Buffer YouTube channel, so section 4 is optional. The popular-themes lookup and custom thumbnails need section 4.
+
 **Platforms:** it now posts to YouTube and TikTok only. For Buffer you only need to connect TikTok; ignore the Instagram and Facebook account steps unless you add them to `platforms`.
 
 ```

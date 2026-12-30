@@ -95,6 +95,12 @@ class Content(unittest.TestCase):
         self.assertNotIn("publishAt", youtube.metadata(SAMPLE, "z", "test", True)["status"])
         self.assertIn("publishAt", youtube.metadata(SAMPLE, "z", "live", True)["status"])
 
+    def test_youtube_through_buffer(self):
+        p = buffer.post_input("youtube", "c", SAMPLE, "u", "2026-01-01T00:00:00Z", "test", True, False)
+        self.assertTrue(p["saveToDraft"])
+        self.assertEqual(p["metadata"]["youtube"]["categoryId"], "1")
+        self.assertFalse(p["metadata"]["youtube"]["madeForKids"])
+
     def test_late_slot_moves_forward(self):
         now = dt.datetime(2026, 1, 1, 18, tzinfo=dt.timezone.utc)
         self.assertEqual(publisher.due_time("2026-01-01T17:00:00Z", now), "2026-01-01T18:20:00Z")

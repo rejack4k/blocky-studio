@@ -29,7 +29,8 @@ def submit_one(data, vid, platform, cfg, files, channels):
     story = entry["story"]
     due = due_time(entry["due"])
     try:
-        if platform == "youtube":
+        if platform == "youtube" and os.environ.get("YT_REFRESH_TOKEN"):
+            st["via"] = "youtube"
             video, thumb = files(vid)
             st.update(status="submitting", attempts=st["attempts"] + 1)
             ledger.save(data, f"{vid} {platform} submitting")     # if this fails we do not upload
@@ -37,8 +38,9 @@ def submit_one(data, vid, platform, cfg, files, channels):
         else:
             if platform not in channels:
                 raise Rejected(f"no {platform} channel connected in Buffer")
+            st["via"] = "buffer"     # also YouTube, when no Google API keys are set
             payload = buffer.post_input(platform, channels[platform], story, entry["video_url"], due,
-                                        cfg["mode"], cfg["label_ai_generated"])
+                                        cfg["mode"], cfg["label_ai_generated"], cfg["made_for_kids"])
             st.update(status="submitting", attempts=st["attempts"] + 1)
             ledger.save(data, f"{vid} {platform} submitting")
             pid = buffer.create(payload)
@@ -70,7 +72,7 @@ def is_duplicate(data, vid):
 def publish_all(cfg, data, files):
     if cfg["made_for_kids"] is None:
         raise SystemExit("Set made_for_kids: true or false in config.yaml (required by YouTube/COPPA).")
-    need_buffer = any(p != "youtube" for p in cfg["platforms"])
+    need_buffer = any(p != "youtube" for p in cfg["platforms"]) or not os.environ.get("YT_REFRESH_TOKEN")
     channels = {}
     if need_buffer:
         try:
@@ -94,7 +96,7 @@ def verify_all(cfg, data):
             try:
                 if st["status"] in ("submitting", "unknown"):
                     found = None
-                    if platform == "youtube":
+                    if platform == "youtube" and st.get("via") != "buffer":
                         found = youtube.find_by_title(youtube.metadata(entry["story"], entry["due"], cfg["mode"], False)["snippet"]["title"])
                     if found:
                         st.update(status="scheduled", id=found, error="")
@@ -102,7 +104,7 @@ def verify_all(cfg, data):
                         st.update(status="unknown", error="run stopped during upload")
                         notify.send(f"CHECK {platform} for '{title}': the run stopped mid-upload. See SETUP.md, 'Unknown status'.")
                 if st["status"] == "scheduled":
-                    mod = youtube if platform == "youtube" else buffer
+                    mod = youtube if platform == "youtube" and st.get("via") != "buffer" else buffer
                     new, info = mod.status(st["id"], cfg["mode"])
                     if new == "published":
                         st.update(status="published", link=info)

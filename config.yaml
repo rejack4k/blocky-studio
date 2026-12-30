@@ -14,7 +14,7 @@ slots: ["12:00", "18:00"]     # starting points; adjust from your analytics
 
 platforms: [youtube, tiktok]   # add instagram, facebook later if you want
 label_ai_generated: true
-voice_style: shorts   # "shorts" (fast, bright), "kids" or "normal"
+voice_style: dramatic   # "dramatic" (deeper), "shorts" (fast, bright), "kids" or "normal"
 
 # Picks THEMES from popular videos (titles only; nothing is downloaded or copied).
 trends:

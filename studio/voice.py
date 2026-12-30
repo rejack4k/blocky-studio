@@ -38,9 +38,15 @@ SHORTS = {"f": [("af_heart", 1.16), ("af_bella", 1.10), ("af_nova", 1.22)],
 SHORTS_NARRATOR = ("af_sarah", 1.08)
 SHORTS_TEMPO = 1.1
 
+# "dramatic": lower and serious. Each character keeps their own voice, pitched down.
+DRAMATIC_NARRATOR = ("am_onyx", 0.9)
+DEEPER = 0.88
+
 def voice_for(chars, speaker, style):
     c = chars.get(speaker)
     kids = style == "kids"
+    if style == "dramatic":
+        return (c["voice"], c["pitch"] * DEEPER) if c else DRAMATIC_NARRATOR
     if style == "shorts":
         if not c:
             return SHORTS_NARRATOR

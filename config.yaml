@@ -3,7 +3,7 @@ channel_name: "Blocky Tales"
 
 # "test" = YouTube uploads as PRIVATE, TikTok/IG/FB saved as Buffer DRAFTS.
 # "live" = public, scheduled. Switch only after watching a few test videos.
-mode: test
+mode: live
 
 # REQUIRED legal declaration (YouTube / COPPA). Roblox-style stories are often
 # aimed at children. Set true or false honestly; the system won't publish while null.

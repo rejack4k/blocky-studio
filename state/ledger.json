@@ -609,8 +609,9 @@
      "error": ""
     },
     "tiktok": {
-     "status": "pending",
-     "attempts": 0
+     "status": "submitting",
+     "attempts": 1,
+     "via": "buffer"
     }
    }
   }

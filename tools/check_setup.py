@@ -15,15 +15,10 @@ def check(name, fn):
 def kids():
     assert cfg["made_for_kids"] is not None, "set made_for_kids in config.yaml"
 
-def gemini():
-    errors = []
-    for model in cfg["story"]["models"]:     # same fallback order as the daily run
-        try:
-            story.call_gemini(model, 'Return JSON {"ok": true}')
-            return model
-        except story.StoryError as e:
-            errors.append(str(e)[:200])
-    raise story.StoryError(" | ".join(errors))
+def gemini():     # writes one real story, with the same retries and backup models as the daily run
+    st = story.generate(cfg, [], "school story")
+    words = sum(len(line["text"].split()) for sc in st["scenes"] for line in sc["lines"])
+    return f"wrote '{st['title']}' ({words} words)"
 
 def channels():
     found = buffer.channels()
@@ -32,7 +27,7 @@ def channels():
     return list(found)
 
 check("config made_for_kids", kids)
-check("Gemini API key", gemini)
+check("Story writer", gemini)
 if "youtube" in cfg["platforms"] and os.environ.get("YT_REFRESH_TOKEN"):
     check("YouTube token", lambda: youtube.token() and None)
 check("Buffer channels", channels)

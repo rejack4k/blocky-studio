@@ -16,9 +16,9 @@ def _engine():
     from kokoro_onnx import Kokoro
     return Kokoro(str(ASSETS / "kokoro-v1.0.int8.onnx"), str(ASSETS / "voices-v1.0.bin"))
 
-def say(text, voice, pitch=1.0):
+def say(text, voice, pitch=1.0, tempo=1.0):
     lang = "en-gb" if voice.startswith("b") else "en-us"
-    w, sr = _engine().create(text, voice=voice, speed=1.0 / pitch, lang=lang)
+    w, sr = _engine().create(text, voice=voice, speed=tempo / pitch, lang=lang)
     assert sr == SR
     if abs(pitch - 1) > 0.01:  # resample: raises pitch and restores the speed
         idx = np.arange(0, len(w) - 1, pitch)
@@ -32,13 +32,26 @@ def say(text, voice, pitch=1.0):
 KID_VOICES = [("af_heart", 1.28), ("af_nova", 1.38), ("af_bella", 1.22), ("af_sarah", 1.33)]
 KID_NARRATOR = ("bf_emma", 1.25)
 
-def voice_for(chars, speaker, kids):
+# "shorts": quick, bright, energetic; keeps boys and girls sounding different.
+SHORTS = {"f": [("af_heart", 1.16), ("af_bella", 1.10), ("af_nova", 1.22)],
+          "m": [("am_puck", 1.18), ("am_michael", 1.10), ("am_fenrir", 1.05)]}
+SHORTS_NARRATOR = ("af_sarah", 1.08)
+SHORTS_TEMPO = 1.1
+
+def voice_for(chars, speaker, style):
     c = chars.get(speaker)
+    kids = style == "kids"
+    if style == "shorts":
+        if not c:
+            return SHORTS_NARRATOR
+        sex = c["voice"][1]                       # af_/am_/bf_/bm_
+        same = [k for k, v in chars.items() if v["voice"][1] == sex]
+        return SHORTS[sex][same.index(speaker) % len(SHORTS[sex])]
     if kids:
         return KID_VOICES[list(chars).index(speaker) % len(KID_VOICES)] if c else KID_NARRATOR
     return (c["voice"], c["pitch"]) if c else (NARRATOR_VOICE, 1.0)
 
-def build(story, workdir, fps, seed, kids=False):
+def build(story, workdir, fps, seed, style="normal"):
     """Creates mix.wav + timeline (every picture, sound and subtitle time comes from here)."""
     chars = {c["id"]: c for c in story["characters"]}
     t, clips, cues, sounds = 0.15, [], [], []
@@ -48,7 +61,8 @@ def build(story, workdir, fps, seed, kids=False):
             t += SCENE_GAP
         for li, ln in enumerate(scene["lines"]):
             c = chars.get(ln["speaker"])
-            w = say(ln["text"], *voice_for(chars, ln["speaker"], kids))
+            w = say(ln["text"], *voice_for(chars, ln["speaker"], style),
+                    tempo=SHORTS_TEMPO if style == "shorts" else 1.0)
             w = w / (np.abs(w).max() + 1e-9) * 0.8
             dur = len(w) / SR
             cues.append({"start": round(t, 3), "end": round(t + dur, 3), "scene": si, "line": li, **ln,

@@ -29,8 +29,8 @@ def say(text, voice, pitch=1.0, tempo=1.0):
     return w[max(0, loud[0] - 600): loud[-1] + 1200].astype(np.float32)
 
 # No free child voices exist in Kokoro, so adult voices are pitched up. One per character.
-KID_VOICES = [("af_heart", 1.28), ("af_nova", 1.38), ("af_bella", 1.22), ("af_sarah", 1.33)]
-KID_NARRATOR = ("bf_emma", 1.25)
+KID_VOICES = [("af_heart", 1.45), ("af_nova", 1.58), ("af_bella", 1.38), ("af_sarah", 1.52)]
+KID_NARRATOR = ("bf_emma", 1.40)
 
 # "shorts": quick, bright, energetic; keeps boys and girls sounding different.
 SHORTS = {"f": [("af_heart", 1.16), ("af_bella", 1.10), ("af_nova", 1.22)],

@@ -2,7 +2,7 @@
 (Buffer downloads videos from a URL). Uses the `gh` CLI that every GitHub runner has."""
 import os, shutil, subprocess
 from pathlib import Path
-from .config import WORK
+from .config import ROOT, WORK
 
 def gh(*args, check=True):
     p = subprocess.run(["gh", *args], capture_output=True, text=True)
@@ -31,7 +31,7 @@ def fetch(vid):
 def build_site(video_ids, site: Path, keep=8):
     shutil.rmtree(site, ignore_errors=True)
     site.mkdir(parents=True)
-    (site / "index.html").write_text("<!doctype html><title>media</title>")
+    shutil.copytree(ROOT / "site", site, dirs_exist_ok=True)     # home page + privacy policy
     for vid in sorted(video_ids)[-keep:]:
         try:
             shutil.copy(fetch(vid)[0], site / f"{vid}.mp4")

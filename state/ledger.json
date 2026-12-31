@@ -617,6 +617,310 @@
      "error": ""
     }
    }
+  },
+  "2026-12-31-1": {
+   "created": "2026-12-31T04:19:45.386928+00:001",
+   "due": "2026-12-31T17:00:00Z",
+   "sha256": "628e9097b8ccf53906abe6ddcc965f9c8d2dbb6951b24511ea22669d52aa187d",
+   "duration": 70.4,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2026-12-31-1.mp4",
+   "story": {
+    "title": "The Secret of the Red Umbrella",
+    "logline": "Two students suspect their grumpy substitute teacher is up to no good until his mysterious red umbrella reveals a dangerous secret.",
+    "category": "school story",
+    "mood": "suspense",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Leo",
+      "voice": "am_puck",
+      "pitch": 1.05,
+      "skin": "#ffcc99",
+      "hair": "spiky",
+      "hair_color": "#4a2e00",
+      "shirt": "#ff3333",
+      "pants": "#1a1a1a",
+      "accessory": "none"
+     },
+     {
+      "id": "c2",
+      "name": "Mia",
+      "voice": "af_bella",
+      "pitch": 1.0,
+      "skin": "#f0c8a0",
+      "hair": "ponytail",
+      "hair_color": "#000000",
+      "shirt": "#3399ff",
+      "pants": "#ffffff",
+      "accessory": "glasses"
+     },
+     {
+      "id": "c3",
+      "name": "Mr. Vance",
+      "voice": "am_fenrir",
+      "pitch": 0.95,
+      "skin": "#e0b080",
+      "hair": "bald",
+      "hair_color": "#000000",
+      "shirt": "#333333",
+      "pants": "#555555",
+      "accessory": "tie"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "school_yard",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Our substitute teacher is definitely a secret monster!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "Leo, stop being dramatic! Mr. Vance is just grumpy.",
+        "emotion": "neutral",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Look at him! He's tightly clutching that bright red umbrella!",
+        "emotion": "scared",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "It is completely sunny today! Why is he holding an umbrella?",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Stay away from the wall, kids! Get inside right now!",
+        "emotion": "angry",
+        "action": "wave",
+        "shot": "wide",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c1",
+        "text": "See? He is blocking the exit door with that umbrella!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "setting": "classroom",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2"
+      ],
+      "lines": [
+       {
+        "speaker": "c2",
+        "text": "He locked the hallway door from the outside!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "knock"
+       },
+       {
+        "speaker": "c1",
+        "text": "He keeps holding that red umbrella like a dark shadow weapon!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "What if he is hiding something terrible behind the wall?",
+        "emotion": "scared",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c1",
+        "text": "We must sneak outside through the window and take it!",
+        "emotion": "happy",
+        "action": "jump",
+        "shot": "medium",
+        "sfx": "pop"
+       }
+      ]
+     },
+     {
+      "setting": "school_yard",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Drop that red umbrella right now, Mr. Vance!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c3",
+        "text": "No! Stop walking toward me, you foolish kids!",
+        "emotion": "scared",
+        "action": "wave",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "You cannot keep us trapped in school like this!",
+        "emotion": "angry",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I am trying to keep this shield raised!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "scratch"
+       },
+       {
+        "speaker": "c1",
+        "text": "I am snatching that red umbrella away right now!",
+        "emotion": "angry",
+        "action": "jump",
+        "shot": "closeup",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c3",
+        "text": "Stop! Look up at the wooden roof eaves right above!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "wide",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "c2",
+        "text": "Is that a massive nest of super angry wild wasps?!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c3",
+        "text": "Yes! This red umbrella is shielding you from their giant swarm!",
+        "emotion": "neutral",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I found the nest at dawn and stood here so nobody got stung.",
+        "emotion": "neutral",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "You were not trapping us... you were actually protecting us!",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c2",
+        "text": "You stood here all morning holding that heavy red umbrella?",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Of course! Now get inside safely while exterminators handle the wasps!",
+        "emotion": "smug",
+        "action": "wave",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Mr. Vance, you are officially our favorite superhero teacher!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "pop"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "SECRET RED UMBRELLA",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "The Scary Teacher's Red Umbrella Mystery! \ud83c\udf02\ud83d\udc1d",
+     "youtube_description": "Leo and Mia think their substitute teacher is up to something creepy with a red umbrella. But the truth behind his strange behavior surprises everyone!",
+     "tags": [
+      "cartoon",
+      "schoolstory",
+      "animation",
+      "3d animation",
+      "twist ending"
+     ],
+     "tiktok": "Why was the teacher carrying a red umbrella on a sunny day? \ud83d\ude31 #cartoon #schoollife",
+     "instagram": "The mystery of the red umbrella! Watch until the end for the secret twist. \ud83d\udc1d\u2728",
+     "facebook": "Leo thought his teacher was evil, but the red umbrella was holding back a huge secret!",
+     "hashtags": [
+      "#SchoolStory",
+      "#Animation",
+      "#ShortStory",
+      "#PlotTwist"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }

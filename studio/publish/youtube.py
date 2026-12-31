@@ -7,8 +7,8 @@ API = "https://www.googleapis.com/youtube/v3"
 
 def token():
     r = requests.post("https://oauth2.googleapis.com/token", timeout=60, data={
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})
+        "client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token"})
     if r.status_code != 200:
         raise Rejected(f"YouTube login failed ({r.json().get('error')}). Re-run tools/youtube_auth.py")
     return {"Authorization": f"Bearer {r.json()['access_token']}"}

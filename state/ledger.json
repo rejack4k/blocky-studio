@@ -919,9 +919,12 @@
      "error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
     },
     "tiktok": {
-     "status": "submitting",
+     "status": "scheduled",
      "attempts": 1,
-     "via": "buffer"
+     "via": "buffer",
+     "id": "6b35d8190ddb17bb3e3a8ca9",
+     "due": "2026-12-31T17:00:00Z",
+     "error": ""
     }
    }
   },

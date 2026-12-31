@@ -921,6 +921,299 @@
      "attempts": 0
     }
    }
+  },
+  "2026-12-31-2": {
+   "created": "2026-12-31T04:20:04.092454+00:002",
+   "due": "2026-12-31T23:00:00Z",
+   "sha256": "d536cbacf22bb026ff43b7e217ab3f37945f793b2645828cfd4c35a5a9ef4761",
+   "duration": 68.6,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2026-12-31-2.mp4",
+   "story": {
+    "title": "The Attic Map Haunting",
+    "logline": "Two kids uncover spooky shadows and screeching noises while following an ancient map in their attic.",
+    "category": "kid-friendly horror mystery",
+    "mood": "horror",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Leo",
+      "voice": "am_puck",
+      "pitch": 1.05,
+      "skin": "#ffdbac",
+      "hair": "spiky",
+      "hair_color": "#4a2e00",
+      "shirt": "#ff4500",
+      "pants": "#1e90ff",
+      "accessory": "none"
+     },
+     {
+      "id": "c2",
+      "name": "Sam",
+      "voice": "af_nova",
+      "pitch": 1.02,
+      "skin": "#f1c27d",
+      "hair": "ponytail",
+      "hair_color": "#2b1d0c",
+      "shirt": "#32cd32",
+      "pants": "#2f4f4f",
+      "accessory": "glasses"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "haunted_house",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "The phantom in our dusty attic is awake tonight!",
+        "emotion": "scared",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "Leo, look! That ancient map on the table is glowing red!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c1",
+        "text": "Every time we unfold it, a loud screeching voice echoes!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c2",
+        "text": "Do you think a cursed pirate ghost is inside this paper?",
+        "emotion": "scared",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "We must follow the marked X right now to break the curse!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "knock"
+       },
+       {
+        "speaker": "c2",
+        "text": "Wait! The shadowy claws on the wall are getting closer!",
+        "emotion": "scared",
+        "action": "fall",
+        "shot": "wide",
+        "sfx": "sting"
+       }
+      ]
+     },
+     {
+      "setting": "mansion",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "The old map points directly to this rusty treasure chest!",
+        "emotion": "scared",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "scratch"
+       },
+       {
+        "speaker": "c2",
+        "text": "Hear that sound? It sounds like sharp ghost teeth rattling loudly!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c1",
+        "text": "The map is shaking frantically right out of my hands!",
+        "emotion": "surprised",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "Do not open that chest, Leo! The ghost will escape!",
+        "emotion": "scared",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "c1",
+        "text": "I have to try! The glowing X is getting brighter!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look out! Something dark just jumped out from behind the corner!",
+        "emotion": "scared",
+        "action": "jump",
+        "shot": "wide",
+        "sfx": "sting"
+       }
+      ]
+     },
+     {
+      "setting": "haunted_house",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "AHHH! The spooky phantom shadow is flying right toward us!",
+        "emotion": "scared",
+        "action": "fall",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c2",
+        "text": "Hold on! Shine your bright flashlight directly at the map!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "Why should I? What are you looking at, Sam?",
+        "emotion": "neutral",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look! The giant claw shadow comes from the map's torn edge!",
+        "emotion": "smug",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "Wait! Then what is making that horrible screeching sound inside?",
+        "emotion": "surprised",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look inside the hollow wooden handle of the old map!",
+        "emotion": "happy",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "It is my lost pet cricket, Pip! He got stuck!",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c2",
+        "text": "His tiny chirps echoed through the hollow map tube like magic!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "And the map's jagged edges cast those scary monster shadows!",
+        "emotion": "happy",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "So there was never a ghost, just Pip in a map!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Next time, we will only read mysterious maps under bright lights!",
+        "emotion": "happy",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "HAUNTED MAP SECRET!",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "The Creepy Old Map Haunting Secret! \ud83d\udcdc\ud83d\udc7b",
+     "youtube_description": "Leo and Sam follow a mysterious ancient map into the attic when terrifying phantom sounds begin. Can they solve the spooky mystery before it catches them?",
+     "tags": [
+      "3d",
+      "animation",
+      "cartoon",
+      "story",
+      "kids",
+      "mystery",
+      "haunted"
+     ],
+     "tiktok": "The old map was haunting them... or was it? \ud83d\udcdc\ud83d\udc7b #3d #cartoon #scary",
+     "instagram": "A terrifying mystery inside an ancient attic map! \ud83d\udc7b\ud83d\udcdc",
+     "facebook": "Can Leo and Sam solve the attic map curse before it's too late?",
+     "hashtags": [
+      "#3Danimation",
+      "#ShortStory",
+      "#Mystery",
+      "#KidsCartoon",
+      "#Spooky"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }

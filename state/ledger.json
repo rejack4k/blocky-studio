@@ -1539,6 +1539,295 @@
      "attempts": 0
     }
    }
+  },
+  "2027-01-01-2": {
+   "created": "2027-01-01T04:24:19.073645+00:002",
+   "due": "2027-01-01T23:00:00Z",
+   "sha256": "5fffd9cd07468238493f3b7d437d817217ee9491a58041ae3a92f2dcc81d9828",
+   "duration": 84.4,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2027-01-01-2.mp4",
+   "story": {
+    "title": "The Delayed Rescue Signal",
+    "logline": "Cadet Maya races to save her commander after hearing a distress signal from a toy robot, unaware of the true timeline.",
+    "category": "military rescue",
+    "mood": "suspense",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Maya",
+      "voice": "af_nova",
+      "pitch": 1.05,
+      "skin": "#e0ac69",
+      "hair": "ponytail",
+      "hair_color": "#ff9900",
+      "shirt": "#2b5329",
+      "pants": "#1a3319",
+      "accessory": "none"
+     },
+     {
+      "id": "c2",
+      "name": "Commander Rex",
+      "voice": "am_adam",
+      "pitch": 0.98,
+      "skin": "#c58c85",
+      "hair": "short",
+      "hair_color": "#333333",
+      "shirt": "#2b5329",
+      "pants": "#1a3319",
+      "accessory": "helmet"
+     },
+     {
+      "id": "c3",
+      "name": "Sergeant Knox",
+      "voice": "bm_george",
+      "pitch": 0.95,
+      "skin": "#8d5524",
+      "hair": "bald",
+      "hair_color": "#000000",
+      "shirt": "#2b5329",
+      "pants": "#1a3319",
+      "accessory": "glasses"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "military_base",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c2",
+        "text": "We are trapped! Send the tactical rescue squad immediately!",
+        "emotion": "scared",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c1",
+        "text": "Commander Rex is under heavy attack at the south sector base!",
+        "emotion": "scared",
+        "action": "jump",
+        "shot": "medium",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c3",
+        "text": "Hold on, Cadet Maya! That frantic emergency signal is coming from this toy robot!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "The Commander gave me that little toy robot for good luck!",
+        "emotion": "neutral",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Listen closely to it! The distress audio is broadcasting on a delayed loop!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "No time to analyze! Rex needs our immediate air support right now!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c3",
+        "text": "Maya, stop and wait! You are totally misinterpreting the time order!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "I am launching the high-speed rescue helicopter right now!",
+        "emotion": "angry",
+        "action": "exit",
+        "shot": "medium",
+        "sfx": "whoosh"
+       }
+      ]
+     },
+     {
+      "setting": "rooftop",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Commander Rex! Get down! I have officially arrived for your extraction!",
+        "emotion": "scared",
+        "action": "enter",
+        "shot": "wide",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "c2",
+        "text": "Extraction? Maya, why on earth are you wearing full combat gear?",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Your toy robot beamed a panicked distress call to base ten minutes ago!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "That emergency distress call did not happen ten minutes ago, Cadet.",
+        "emotion": "neutral",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c1",
+        "text": "What do you mean? I clearly heard a voice screaming for help!",
+        "emotion": "scared",
+        "action": "jump",
+        "shot": "closeup",
+        "sfx": "heartbeat"
+       }
+      ]
+     },
+     {
+      "setting": "military_base",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c3",
+        "text": "I tried telling you back at command! That playback audio was from LAST week!",
+        "emotion": "smug",
+        "action": "enter",
+        "shot": "wide",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "Last week? But Commander Rex was definitely not trapped anywhere last week!",
+        "emotion": "surprised",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Correct! YOU were the one trapped in that dark collapsed bunker last week!",
+        "emotion": "happy",
+        "action": "point",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c1",
+        "text": "Wait a second! That panicked screaming voice on the toy robot was ME?!",
+        "emotion": "surprised",
+        "action": "jump",
+        "shot": "closeup",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c3",
+        "text": "The toy robot accidentally pitch-shifted your old rescue recording during our routine system test!",
+        "emotion": "happy",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c2",
+        "text": "You rushed across base to save me before checking who was actually in danger!",
+        "emotion": "happy",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Well, at least my emergency rescue response time broke the base record today!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c2",
+        "text": "You officially passed the sudden rescue exam, Cadet! Now stow that robot!",
+        "emotion": "happy",
+        "action": "talk",
+        "shot": "wide",
+        "sfx": "none"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "RESCUE FROM THE PAST?",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "The Toy Robot's Secret Distress Call! \ud83e\udd16 Helicopter Rescue Twist",
+     "youtube_description": "Cadet Maya rushes to launch a military rescue mission after hearing a distress signal from a toy robot. But when she arrives, she realizes the timeline of the message was completely wrong!",
+     "tags": [
+      "3d cartoon",
+      "military rescue",
+      "storytime",
+      "animation",
+      "plot twist"
+     ],
+     "tiktok": "She launched a whole military rescue mission for the wrong timeline! \ud83d\ude81\ud83e\udd16 #cartoon #animation",
+     "instagram": "When a toy robot's distress signal leads to the ultimate military rescue confusion! \ud83d\ude81\ud83e\udd16",
+     "facebook": "Cadet Maya launches an emergency military rescue mission, but the toy robot's message wasn't what it seemed!",
+     "hashtags": [
+      "#3danimation",
+      "#cartoon",
+      "#militaryrescue",
+      "#plottwist",
+      "#animation"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }

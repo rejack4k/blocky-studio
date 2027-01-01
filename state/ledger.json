@@ -1826,9 +1826,10 @@
    },
    "platforms": {
     "youtube": {
-     "status": "submitting",
+     "status": "failed",
      "attempts": 1,
-     "via": "youtube"
+     "via": "youtube",
+     "error": "YouTube login failed (invalid_client). Re-run tools/youtube_auth.py"
     },
     "tiktok": {
      "status": "pending",

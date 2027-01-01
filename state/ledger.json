@@ -1228,6 +1228,317 @@
      "link": "https://tiktok.com/@shadowstone270/video/7725607422957554962"
     }
    }
+  },
+  "2027-01-01-1": {
+   "created": "2027-01-01T04:24:01.362261+00:001",
+   "due": "2027-01-01T17:00:00Z",
+   "sha256": "45aa98accf16c225c96167d02df20ffa9faaa494c62c319560642b9d1342c153",
+   "duration": 78.3,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2027-01-01-1.mp4",
+   "story": {
+    "title": "The Secret of the Paper Crown",
+    "logline": "When Rex cruelly steals Leo's handmade paper crown, a sudden sky attack reveals his true heroic motive.",
+    "category": "betrayal and friendship",
+    "mood": "suspense",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Leo",
+      "voice": "am_puck",
+      "pitch": 1.05,
+      "skin": "#ffd1b3",
+      "hair": "spiky",
+      "hair_color": "#4a2e18",
+      "shirt": "#2980b9",
+      "pants": "#2c3e50",
+      "accessory": "none"
+     },
+     {
+      "id": "c2",
+      "name": "Maya",
+      "voice": "af_bella",
+      "pitch": 1.1,
+      "skin": "#f5cda8",
+      "hair": "ponytail",
+      "hair_color": "#e67e22",
+      "shirt": "#e74c3c",
+      "pants": "#34495e",
+      "accessory": "glasses"
+     },
+     {
+      "id": "c3",
+      "name": "Rex",
+      "voice": "am_fenrir",
+      "pitch": 0.95,
+      "skin": "#e0ac69",
+      "hair": "short",
+      "hair_color": "#111111",
+      "shirt": "#27ae60",
+      "pants": "#1e272c",
+      "accessory": "crown"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "classroom",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Rex stole my crown and destroyed our friendship!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "I still cannot believe he ripped it from your head!",
+        "emotion": "surprised",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Ha! Only a true champion deserves to wear this crown!",
+        "emotion": "smug",
+        "action": "laugh",
+        "shot": "wide",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "We spent three days building that paper crown together, Rex!",
+        "emotion": "angry",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Too bad! Finders keepers, losers weep! Stay away from me!",
+        "emotion": "smug",
+        "action": "exit",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c2",
+        "text": "He locked the gate behind him! That backstabbing bully!",
+        "emotion": "angry",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "knock"
+       },
+       {
+        "speaker": "c1",
+        "text": "Quick, Maya, jump over the wooden fence! After him!",
+        "emotion": "angry",
+        "action": "jump",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "setting": "school_yard",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Cornered at last! Hand over the paper crown right now!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Get back, Leo! Do not come any closer to this yard!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c2",
+        "text": "Stop acting like you own the school! You betrayed us!",
+        "emotion": "angry",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I told you idiots to stay back! Just run inside!",
+        "emotion": "angry",
+        "action": "wave",
+        "shot": "wide",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c1",
+        "text": "We are not running! What is that screeching noise above us?",
+        "emotion": "surprised",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "scratch"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look up! The flock of territorial crows is diving down fast!",
+        "emotion": "scared",
+        "action": "point",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c3",
+        "text": "Get down! They only strike whatever has shiny golden foil!",
+        "emotion": "scared",
+        "action": "fall",
+        "shot": "medium",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "c1",
+        "text": "Wait... the shiny foil you glued onto my paper crown?!",
+        "emotion": "surprised",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c3",
+        "text": "Yes! You were standing directly beneath their rooftop nest, completely oblivious!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "They were about to dive right into Leo's face!",
+        "emotion": "surprised",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I snatched the crown so they would target me instead!",
+        "emotion": "angry",
+        "action": "jump",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c1",
+        "text": "You pretended to betray me... just to take the hit?",
+        "emotion": "crying",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I could not let my best friend get pecked to pieces!",
+        "emotion": "happy",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Now watch this! Tucking the foil under my heavy coat!",
+        "emotion": "neutral",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c2",
+        "text": "The birds cannot see the glitter anymore! They are flying away!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c1",
+        "text": "Rex, you are not a villain at all. You are a hero!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "A real king always protects his loyal court. Friends forever?",
+        "emotion": "happy",
+        "action": "wave",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Friends forever, Your Majesty. Let us share the royal crown!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "wide",
+        "sfx": "ding"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "TRAITOR OR HERO?",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "He Stole the Golden Paper Crown... But Look Why! \ud83d\udc51",
+     "youtube_description": "Leo thought Rex ruined their friendship over a paper crown, but the truth is shocking. Watch what happens when danger strikes from above!",
+     "tags": [
+      "animation",
+      "friendship",
+      "twist ending",
+      "3d cartoon",
+      "shorts"
+     ],
+     "tiktok": "He stole his crown... but he was actually saving his life! \ud83d\udc51 #cartoon #twist",
+     "instagram": "Never judge a friend until you know the whole story! \ud83d\udc51 #animation #friendship",
+     "facebook": "Rex looked like a greedy traitor until the truth flew in from above! \ud83d\udc51",
+     "hashtags": [
+      "#animation",
+      "#twist",
+      "#friendship",
+      "#storytime",
+      "#3dcartoon"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }

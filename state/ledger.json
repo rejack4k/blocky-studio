@@ -1537,12 +1537,13 @@
      "error": "YouTube login failed (invalid_client). Re-run tools/youtube_auth.py"
     },
     "tiktok": {
-     "status": "scheduled",
+     "status": "published",
      "attempts": 1,
      "via": "buffer",
      "id": "6b372a934ded4d9c91c10c0d",
      "due": "2027-01-01T17:00:00Z",
-     "error": ""
+     "error": "",
+     "link": "https://tiktok.com/@shadowstone270/video/7725886227882233089"
     }
    }
   },

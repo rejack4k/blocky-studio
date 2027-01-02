@@ -2133,8 +2133,8 @@
    },
    "platforms": {
     "youtube": {
-     "status": "failed",
-     "attempts": 1,
+     "status": "submitting",
+     "attempts": 2,
      "via": "youtube",
      "error": "YouTube login failed (invalid_client). Re-run tools/youtube_auth.py"
     },

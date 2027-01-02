@@ -2133,8 +2133,9 @@
    },
    "platforms": {
     "youtube": {
-     "status": "pending",
-     "attempts": 0
+     "status": "submitting",
+     "attempts": 1,
+     "via": "youtube"
     },
     "tiktok": {
      "status": "pending",

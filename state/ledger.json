@@ -2141,6 +2141,333 @@
      "attempts": 0
     }
    }
+  },
+  "2027-01-02-2": {
+   "created": "2027-01-02T04:12:59.597536+00:002",
+   "due": "2027-01-02T23:00:00Z",
+   "sha256": "4ef434a0306b1819907acc9ac402a5f02c6060650da77f9f9322f575e8b5e717",
+   "duration": 72.6,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2027-01-02-2.mp4",
+   "story": {
+    "title": "The Stolen Toy Robot Mystery",
+    "logline": "When a grumpy shopkeeper suddenly snatches a kid's buzzing toy robot, the boys storm his store only to uncover a wildly fizzy danger.",
+    "category": "funny situation",
+    "mood": "comedy",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Pip",
+      "voice": "af_nova",
+      "pitch": 1.05,
+      "skin": "#fcd0a1",
+      "hair": "spiky",
+      "hair_color": "#3c2415",
+      "shirt": "#ff4d4d",
+      "pants": "#2b3a4a",
+      "accessory": "none"
+     },
+     {
+      "id": "c2",
+      "name": "Jax",
+      "voice": "am_puck",
+      "pitch": 1.02,
+      "skin": "#d99b66",
+      "hair": "cap",
+      "hair_color": "#111111",
+      "shirt": "#3498db",
+      "pants": "#2c3e50",
+      "accessory": "glasses"
+     },
+     {
+      "id": "c3",
+      "name": "Gruff",
+      "voice": "am_fenrir",
+      "pitch": 0.94,
+      "skin": "#f3c298",
+      "hair": "bald",
+      "hair_color": "#ffffff",
+      "shirt": "#7f8c8d",
+      "pants": "#34495e",
+      "accessory": "tie"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "street",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "That grumpy shopkeeper just stole my toy robot!",
+        "emotion": "surprised",
+        "action": "jump",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "Mr. Gruff? But you literally just turned it on!",
+        "emotion": "surprised",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "He glared at it with fire and scooped it up!",
+        "emotion": "angry",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Gruff has always hated fun, games, and happy kids!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Look, he ran inside his shop and locked the door!",
+        "emotion": "scared",
+        "action": "step_forward",
+        "shot": "wide",
+        "sfx": "knock"
+       },
+       {
+        "speaker": "c2",
+        "text": "He probably wants to smash my robot into scrap metal!",
+        "emotion": "angry",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "We have to break inside right now and rescue Beep!",
+        "emotion": "angry",
+        "action": "point",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Charge inside! Nobody hurts my little robot!",
+        "emotion": "angry",
+        "action": "jump",
+        "shot": "wide",
+        "sfx": "whoosh"
+       }
+      ]
+     },
+     {
+      "setting": "shop",
+      "night": false,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "Drop the robot, Gruff! We are not afraid of you!",
+        "emotion": "angry",
+        "action": "enter",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Stay back! Do not step any closer!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look at him sweating! He is wrestling it!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Why are you clamping a giant steel pot over it?!",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Because your toy robot is an active sticky soda bomb!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c2",
+        "text": "Wait, what do you mean by a soda bomb?!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Uh oh. Did I mix up the batteries?",
+        "emotion": "surprised",
+        "action": "idle",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "You shoved a boiling fizzy fruit punch can inside it!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Beep's spinning wheels make blazing friction heat when driving fast!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "wide",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Yes! The boiling can was about to explode!",
+        "emotion": "scared",
+        "action": "jump",
+        "shot": "closeup",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c1",
+        "text": "I was holding it right in front of my face!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Duck behind the counter! The steel pot is bulging out!",
+        "emotion": "scared",
+        "action": "step_forward",
+        "shot": "wide",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c2",
+        "text": "Hit the floor! Cover your brand new school jackets!",
+        "emotion": "scared",
+        "action": "fall",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Whoa, look at that giant pink fizzy cloud explode!",
+        "emotion": "surprised",
+        "action": "jump",
+        "shot": "wide",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "c3",
+        "text": "Phew! The heavy pot caught ninety percent of it!",
+        "emotion": "neutral",
+        "action": "idle",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "Mr. Gruff, you are covered in dripping strawberry juice!",
+        "emotion": "happy",
+        "action": "laugh",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "You didn't steal Beep to be mean at all!",
+        "emotion": "surprised",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I ruined my favorite clean apron to protect you kids!",
+        "emotion": "smug",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "You are the sweetest, stickiest hero in this entire town!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "closeup",
+        "sfx": "ding"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "ROBOT EXPLOSION!",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "Why Did The Grumpy Neighbor Steal His Robot?! \ud83e\udd16\ud83d\udca5",
+     "youtube_description": "Pip thinks the angry neighborhood shopkeeper stole his favorite toy robot out of pure malice. When they corner him inside his store, they discover the robot was about to explode with sticky soda!",
+     "tags": [
+      "animation",
+      "funny cartoon",
+      "kids story",
+      "twist ending",
+      "toy robot",
+      "comedy animation"
+     ],
+     "tiktok": "He thought the shopkeeper stole his toy robot, but the truth was explosive! \ud83e\udd16\ud83e\udd64 #cartoon #twist #animation",
+     "instagram": "Never judge a grumpy shopkeeper! He took the blast so they wouldn't get soaked! \ud83c\udf53\ud83d\udca5 #animation #comedy #cartoon",
+     "facebook": "Pip's toy robot was stolen by the neighborhood grump, but what was inside it? Watch till the end! \ud83e\udd16",
+     "hashtags": [
+      "#animation",
+      "#funnycartoon",
+      "#kidsvideo",
+      "#twistending",
+      "#toyrobot"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }

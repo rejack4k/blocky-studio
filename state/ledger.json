@@ -2472,9 +2472,12 @@
      "error": "YouTube login failed (invalid_client). Re-run tools/youtube_auth.py"
     },
     "tiktok": {
-     "status": "submitting",
+     "status": "scheduled",
      "attempts": 1,
-     "via": "buffer"
+     "via": "buffer",
+     "id": "6b38797b5491fab350832c59",
+     "due": "2027-01-02T23:00:00Z",
+     "error": ""
     }
    }
   }

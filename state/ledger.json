@@ -1842,6 +1842,305 @@
      "link": "https://tiktok.com/@shadowstone270/video/7725978294922841352"
     }
    }
+  },
+  "2027-01-02-1": {
+   "created": "2027-01-02T04:12:41.699884+00:001",
+   "due": "2027-01-02T17:00:00Z",
+   "sha256": "abf45e423bdc0644bbafad1d8bc6a69afd597e5ec6a2bc8d985898db97fff58e",
+   "duration": 80.8,
+   "video_url": "https://rejack4k.github.io/blocky-studio/2027-01-02-1.mp4",
+   "story": {
+    "title": "The Flashlight Hero Secret",
+    "logline": "Nova uses her high-tech flashlight against a scary shadow creature, only to reveal his true heroic power.",
+    "category": "superhero",
+    "mood": "action",
+    "characters": [
+     {
+      "id": "c1",
+      "name": "Nova",
+      "voice": "af_nova",
+      "pitch": 1.05,
+      "skin": "#ffdbac",
+      "hair": "spiky",
+      "hair_color": "#ffaa00",
+      "shirt": "#ff0055",
+      "pants": "#222222",
+      "accessory": "cape"
+     },
+     {
+      "id": "c2",
+      "name": "Jax",
+      "voice": "am_puck",
+      "pitch": 1.12,
+      "skin": "#e0ac69",
+      "hair": "short",
+      "hair_color": "#4a2e00",
+      "shirt": "#0088ff",
+      "pants": "#333333",
+      "accessory": "glasses"
+     },
+     {
+      "id": "c3",
+      "name": "Shade",
+      "voice": "am_fenrir",
+      "pitch": 0.94,
+      "skin": "#2c2c54",
+      "hair": "bald",
+      "hair_color": "#000000",
+      "shirt": "#111122",
+      "pants": "#111122",
+      "accessory": "helmet"
+     }
+    ],
+    "scenes": [
+     {
+      "setting": "rooftop",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c1",
+        "text": "The Shadow King is stealing all our city's light!",
+        "emotion": "surprised",
+        "action": "point",
+        "shot": "closeup",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "narrator",
+        "text": "Nova rushed to stop the evil monster before darkness engulfed their entire home!",
+        "emotion": "neutral",
+        "action": "idle",
+        "shot": "wide",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c2",
+        "text": "Look at him, Nova! He's draining every street lamp into his dark chest!",
+        "emotion": "scared",
+        "action": "shake",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Not while I have my ultra photon flashlight ready to fire!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Stay back, kid! Do not point that blinding beam near me!",
+        "emotion": "angry",
+        "action": "talk",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "He sounds totally evil! Blast him right now before he strikes!",
+        "emotion": "scared",
+        "action": "point",
+        "shot": "medium",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "setting": "street",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "narrator",
+        "text": "The spooky shadow creature cornered poor Jax in a pitch-black alleyway!",
+        "emotion": "neutral",
+        "action": "idle",
+        "shot": "wide",
+        "sfx": "heartbeat"
+       },
+       {
+        "speaker": "c2",
+        "text": "Get away from me, you creepy power-stealing nightmare! Help me, Nova!",
+        "emotion": "scared",
+        "action": "fall",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "I need all the light energy in this town right now!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c1",
+        "text": "Take a full-power blast from my hyper flashlight instead, villain!",
+        "emotion": "angry",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "narrator",
+        "text": "Nova turned her flashlight on ultra-bright to destroy the monster forever!",
+        "emotion": "neutral",
+        "action": "idle",
+        "shot": "closeup",
+        "sfx": "ding"
+       }
+      ]
+     },
+     {
+      "setting": "rooftop",
+      "night": true,
+      "cast": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "lines": [
+       {
+        "speaker": "c3",
+        "text": "Yes! Pure photon energy! My chest core is finally fully charged!",
+        "emotion": "happy",
+        "action": "jump",
+        "shot": "medium",
+        "sfx": "pop"
+       },
+       {
+        "speaker": "c1",
+        "text": "Wait a minute... my ultra flashlight didn't hurt you at all?!",
+        "emotion": "surprised",
+        "action": "idle",
+        "shot": "closeup",
+        "sfx": "none"
+       },
+       {
+        "speaker": "narrator",
+        "text": "Wait! The narrator was completely wrong about this shadowy monster's plan!",
+        "emotion": "surprised",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "sting"
+       },
+       {
+        "speaker": "c3",
+        "text": "I absorb raw light energy to build a massive mega forcefield!",
+        "emotion": "smug",
+        "action": "step_forward",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c2",
+        "text": "You aren't a villain? You're actually trying to protect us?!",
+        "emotion": "surprised",
+        "action": "talk",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c3",
+        "text": "Look up! An invisible dark cosmic storm is crashing down on us!",
+        "emotion": "scared",
+        "action": "point",
+        "shot": "wide",
+        "sfx": "boom"
+       },
+       {
+        "speaker": "narrator",
+        "text": "So the scary shadow hero was just trying to save everyone!",
+        "emotion": "happy",
+        "action": "idle",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Flashlight set to maximum turbo beam! Take all my power, Shade!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "whoosh"
+       },
+       {
+        "speaker": "c3",
+        "text": "Shield activated! The dark meteor storm has been completely blocked!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "wide",
+        "sfx": "ding"
+       },
+       {
+        "speaker": "c2",
+        "text": "You saved the town! You're a true secret superhero!",
+        "emotion": "happy",
+        "action": "cheer",
+        "shot": "medium",
+        "sfx": "none"
+       },
+       {
+        "speaker": "c1",
+        "text": "Never judge a shadowy hero until you turn the flashlight on!",
+        "emotion": "smug",
+        "action": "wave",
+        "shot": "closeup",
+        "sfx": "pop"
+       }
+      ]
+     }
+    ],
+    "thumbnail": {
+     "text": "SHADOW VILLAIN SECRET?",
+     "character": "c1",
+     "emotion": "surprised"
+    },
+    "captions": {
+     "youtube_title": "The Scary Shadow Monster Stealing Light! \ud83d\udd26 Superhero Story",
+     "youtube_description": "Nova thinks a shadowy monster is consuming the city's power grid. But when she uses her super flashlight, the ultimate superhero truth comes to light!",
+     "tags": [
+      "superhero",
+      "cartoon",
+      "3d",
+      "animation",
+      "kids",
+      "twist"
+     ],
+     "tiktok": "Is the Shadow King really a villain? Watch the surprising superhero twist! \ud83d\udd26\u2728",
+     "instagram": "Never judge a shadowy creature until you turn on the high-tech flashlight! \ud83d\udd26 Heroic twist inside!",
+     "facebook": "A superhero story with a massive plot twist! Nova discovers what the Shadow King was really doing.",
+     "hashtags": [
+      "#Superhero",
+      "#Cartoon",
+      "#KidsAnimation",
+      "#Storytime",
+      "#PlotTwist"
+     ]
+    }
+   },
+   "platforms": {
+    "youtube": {
+     "status": "pending",
+     "attempts": 0
+    },
+    "tiktok": {
+     "status": "pending",
+     "attempts": 0
+    }
+   }
   }
  }
 }
